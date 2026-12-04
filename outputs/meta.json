@@ -1,0 +1,12 @@
+{
+  "n_internal_fills": 590,
+  "n_venue_fills": 586,
+  "n_injected_breaks": 50,
+  "n_detected_breaks": 50,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "total_realised_pnl": 838.87,
+  "total_unrealised_pnl": -14.24,
+  "n_inventory_breaches": 101
+}

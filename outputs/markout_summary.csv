@@ -1,0 +1,5 @@
+venue,side,markout_1m_bps,markout_5m_bps,markout_15m_bps,markout_30m_bps
+NASDAQ,BUY,11.5715,11.792,12.097,12.593
+NASDAQ,SELL,-8.6276,-8.8981,-9.4657,-10.9722
+NYSE,BUY,11.6257,11.6062,11.8617,12.4073
+NYSE,SELL,-8.0356,-8.1738,-7.8536,-8.7794

@@ -1,0 +1,3 @@
+venue,fill_count,break_count,break_rate,avg_spread_bps,markout_1m_bps,markout_5m_bps,markout_15m_bps,markout_30m_bps,score,overall_rank
+NYSE,293,29,0.099,16.8282,1.6944,1.6149,1.9031,1.7055,1.4,1
+NASDAQ,297,21,0.0707,16.0574,1.4379,1.4121,1.2793,0.7707,1.6,2
